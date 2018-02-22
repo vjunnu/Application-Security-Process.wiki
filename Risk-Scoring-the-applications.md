@@ -1,4 +1,4 @@
-In order order to prioritize the applications, the applications needs to be risk rated based on the data sensitivity, confidentiality, availability, etc. A risk scoring model should be used in classify these applications.
+In order order to prioritize the applications, the application needs to be risk rated based on the data sensitivity, confidentiality, availability, etc. A risk scoring model should be used to classify these applications.Each question below has been assigned a score. If answered as yes, the final score will help determining the risk of the asset based on the given legend. 
 
 **Scoring Model:**
 **Legend:**
@@ -20,7 +20,7 @@ In order order to prioritize the applications, the applications needs to be risk
 1. Does it require Form Based, HTTP/HTTPS or OAuth type of authentication?`2`
 1. Does it require AD, SAML type of authentication`1`
 
-
+```Hint```: A spreadsheet can be used to make the scoring part easy. 
 
 
 
