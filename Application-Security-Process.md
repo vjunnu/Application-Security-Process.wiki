@@ -36,5 +36,16 @@ Once the applications have been risk rated as High, Medium and Low. An assessmen
 1. `Medium risk asset`: Depending the volume of the application it could be set to every 6 months/annually
 1. `Low risk asset`:Depending the volume of the application it could be set to every annually/biannually
 
+# Assessment Notification:
+Inform the respective stakeholder of the assessment
+Include testing window
+Testing environment
+The communication should elaborate the impact of the assessment such as data could be modified, downtime, etc. 
+ 
+
+
+
+
+
 
 
