@@ -49,7 +49,14 @@ https://www.owasp.org/index.php/OWASP_Risk_Rating_Methodology
 https://www.first.org/cvss/calculator/3.0 
 
 
+# Remediation timelines
+A timeline needs to be defined for the identified security finding
 
+Severity
+* `**Critical**`: Immediately or 5 days
+* `**High**`: upto 30 days
+* `**Medium**`: up to 60 days
+* `**Low**`: upto business discretion
 
 
 
