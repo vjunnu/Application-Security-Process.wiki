@@ -43,6 +43,13 @@ Once the applications have been risk rated as High, Medium and Low. An assessmen
 * The communication should elaborate the impact of the assessment such as data could be modified, downtime, etc. 
  
 
+# Vulnerability Risk Rating
+
+https://www.owasp.org/index.php/OWASP_Risk_Rating_Methodology
+https://www.first.org/cvss/calculator/3.0 
+
+
+
 
 
 
